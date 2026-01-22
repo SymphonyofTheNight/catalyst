@@ -43,7 +43,7 @@ export const HeaderSection = forwardRef<React.ComponentRef<'div'>, Props>(
           pinStart={bannerHeight}
         >
           <div className="p-2">
-            <Navigation {...navigation} isFloating={isFloating} />
+            {/* <Navigation {...navigation} isFloating={isFloating} /> */}
           </div>
         </Headroom>
       </div>
